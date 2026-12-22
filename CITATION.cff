@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data or method, please cite it as below."
+title: "Arabic AI search visibility: citation data and repeatable test for Jordan, Saudi Arabia and the UAE"
+type: dataset
+authors:
+  - name: "Markenity"
+    website: "https://markenity.com"
+date-released: 2026-12-19
+url: "https://markenity.com/en/insights/arabic-ai-search-citations-jordan-saudi-uae/"
+repository-code: "https://github.com/markenity/arabic-ai-search-visibility"
+license: CC-BY-4.0
+keywords:
+  - generative engine optimization
+  - answer engine optimization
+  - AI search
+  - Arabic SEO
+  - Jordan
+  - Saudi Arabia
+  - United Arab Emirates

@@ -1,0 +1,16 @@
+{
+  "name": "arabic-ai-search-visibility",
+  "version": "1.0.0",
+  "description": "Arabic AI search citation data, a repeatable answer test and a zero-dependency readiness checker for Arabic and bilingual sites.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Markenity (https://markenity.com)",
+  "homepage": "https://github.com/markenity/arabic-ai-search-visibility",
+  "bin": {"arabic-ai-readiness": "tools/check-arabic-ai-readiness.mjs"},
+  "engines": {"node": ">=18"},
+  "scripts": {
+    "check": "node tools/check-arabic-ai-readiness.mjs",
+    "test": "node --test tools/check-arabic-ai-readiness.test.mjs"
+  },
+  "keywords": ["geo", "aeo", "ai-search", "arabic-seo", "llms-txt", "hreflang", "robots-txt", "mena"]
+}
