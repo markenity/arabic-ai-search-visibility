@@ -1,0 +1,2 @@
+run_date,market,country_setting,language,provider,tool,model,question_id,question_text,answer_id,cited_url,cited_host,claim_the_link_supports,brand_mentioned,brand_recommended,brand_cited,notes
+2026-12-07,Jordan,JO,ar,EXAMPLE PROVIDER,web search,EXAMPLE MODEL,Q01,EXAMPLE: ما هي الشركات التي تساعد في أتمتة المناقصات والعروض الفنية في الأردن؟,A01,https://example.com/page,example.com,EXAMPLE: explains what tender automation covers,no,no,no,Delete this example row before use

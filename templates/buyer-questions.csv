@@ -1,0 +1,13 @@
+id,intent,question_ar,question_en,fill_in
+Q01,find suppliers,ما هي الشركات التي تقدم {service} في {city}؟,Which companies offer {service} in {city}?,service; city
+Q02,compare suppliers,ما الفرق بين شركات {service} في {country} وكيف أختار بينها؟,How do {service} companies in {country} differ and how do I choose?,service; country
+Q03,cost,كم تكلفة {service} لشركة متوسطة في {country}؟,How much does {service} cost for a mid-sized company in {country}?,service; country
+Q04,how it works,كيف تعمل {solution} وما المطلوب من الشركة قبل البدء؟,How does {solution} work and what does a company need before starting?,solution
+Q05,risk,ما المخاطر الشائعة عند تنفيذ {solution} وكيف نتجنبها؟,What are the common risks when implementing {solution} and how do we avoid them?,solution
+Q06,local language,هل يدعم {product_type} اللغة العربية بشكل كامل في الواجهة والتقارير؟,Does {product_type} fully support Arabic in the interface and reports?,product_type
+Q07,integration,كيف أربط {system_a} مع {system_b} دون فقدان البيانات؟,How do I connect {system_a} with {system_b} without losing data?,system_a; system_b
+Q08,regulation,ما المتطلبات التنظيمية في {country} عند {activity}؟,What are the regulatory requirements in {country} for {activity}?,country; activity
+Q09,timeline,كم يستغرق تنفيذ {project} عادة؟,How long does a {project} usually take?,project
+Q10,evaluation,ما الأسئلة التي أطرحها على مزود {service} قبل التعاقد؟,What should I ask a {service} provider before signing?,service
+Q11,alternatives,ما البدائل المتاحة لـ {tool} للشركات في {country}؟,What are the alternatives to {tool} for companies in {country}?,tool; country
+Q12,recommendation,كيف تصبح شركتي من الشركات التي يرشحها الذكاء الاصطناعي في مجال {service}؟,How can my company get recommended by AI assistants for {service}?,service
