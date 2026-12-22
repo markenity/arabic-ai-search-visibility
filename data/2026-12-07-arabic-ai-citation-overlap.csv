@@ -1,0 +1,4 @@
+market,run_date,language,questions,answers_with_citations,cited_hosts,hosts_in_one_answer,hosts_in_two_or_more,share_in_two_or_more,provider,tool,model_recorded,country_setting
+Jordan,2026-12-07,ar,15,15,53,42,11,0.208,OpenAI API,web search,gpt-6.2-sol,approximate JO
+Saudi Arabia,2026-12-07,ar,15,15,64,58,6,0.094,OpenAI API,web search,gpt-6.2-sol,approximate SA
+United Arab Emirates,2026-12-07,ar,15,15,66,59,7,0.106,OpenAI API,web search,gpt-6.2-sol,approximate AE

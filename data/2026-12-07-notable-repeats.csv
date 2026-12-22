@@ -1,0 +1,6 @@
+market,host,answers_citing_host,of_answers,note
+Jordan,qodra.ai,5,15,Most repeated host in the Jordan sample
+Saudi Arabia,stc.com.sa,3,15,Most repeated host in the Saudi sample
+Jordan,markenity.com,0,15,Baseline: the study author was not mentioned or cited
+Saudi Arabia,markenity.com,0,15,Baseline: the study author was not mentioned or cited
+United Arab Emirates,markenity.com,0,15,Baseline: the study author was not mentioned or cited
